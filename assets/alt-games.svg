@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b57"/><stop offset=".55" stop-color="#ff4f8b"/><stop offset="1" stop-color="#8b6cff"/></linearGradient>
+  <radialGradient id="r1" cx=".85" cy=".1" r=".7"><stop offset="0" stop-color="#fff1b8" stop-opacity=".55"/><stop offset="1" stop-color="#fff1b8" stop-opacity="0"/></radialGradient>
+  <radialGradient id="r2" cx=".05" cy=".9" r=".7"><stop offset="0" stop-color="#ff6b57" stop-opacity=".5"/><stop offset="1" stop-color="#ff6b57" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(20)"><circle cx="4" cy="4" r="2.2" fill="rgba(13,10,16,.08)"/></pattern>
+</defs>
+<rect width="512" height="512" fill="#ffc23d"/><rect width="512" height="512" fill="url(#r1)"/><rect width="512" height="512" fill="url(#r2)"/>
+<rect width="512" height="512" fill="url(#dots)"/>
+<g transform="translate(250 249) rotate(-7) scale(.88) translate(-256 -248)">
+  <path d="M222 92 H290 L414 404 H326 L306 350 H206 L186 404 H98 Z M228 286 H284 L256 206 Z" fill="#0d0a10" stroke="#0d0a10" stroke-width="44" stroke-linejoin="round" transform="translate(14 16)"/>
+  <path d="M222 92 H290 L414 404 H326 L306 350 H206 L186 404 H98 Z M228 286 H284 L256 206 Z" fill="#f6ecd9" stroke="#f6ecd9" stroke-width="44" stroke-linejoin="round"/>
+  <path d="M222 92 H290 L414 404 H326 L306 350 H206 L186 404 H98 Z M228 286 H284 L256 206 Z" fill="url(#g)" fill-rule="evenodd" stroke="#0d0a10" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M232 112 H270 L290 162" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="10" stroke-linecap="round"/>
+</g>
+<path d="M414 70 Q421.56 104.44 456 112 Q421.56 119.56 414 154 Q406.44 119.56 372 112 Q406.44 104.44 414 70 Z" fill="#c6f05a" stroke="#0d0a10" stroke-width="7" stroke-linejoin="round"/><path d="M96 124 Q100.68 145.32 122 150 Q100.68 154.68 96 176 Q91.32 154.68 70 150 Q91.32 145.32 96 124 Z" fill="#ffc23d" stroke="#0d0a10" stroke-width="7" stroke-linejoin="round"/><path d="M420 384 Q423.6 400.4 440 404 Q423.6 407.6 420 424 Q416.4 407.6 400 404 Q416.4 400.4 420 384 Z" fill="#4fd1c5" stroke="#0d0a10" stroke-width="7" stroke-linejoin="round"/>
+</svg>

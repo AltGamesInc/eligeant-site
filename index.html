@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eligeant | Parent company of Alt Games</title>
+<meta name="description" content="Eligeant is the parent company of Alt Games, an arcade and publishing platform for indie browser games.">
+<link rel="canonical" href="https://eligeant.com/">
+<link rel="icon" type="image/png" href="assets/eligeant.png">
+<link rel="apple-touch-icon" href="assets/eligeant.png">
+<meta name="theme-color" content="#3a0660">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Eligeant">
+<meta property="og:title" content="Eligeant">
+<meta property="og:description" content="The parent company of Alt Games.">
+<meta property="og:url" content="https://eligeant.com/">
+<meta property="og:image" content="https://eligeant.com/assets/eligeant.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://eligeant.com/#organization",
+      "name": "Eligeant",
+      "url": "https://eligeant.com/",
+      "logo": "https://eligeant.com/assets/eligeant.png",
+      "description": "Eligeant is the parent company of Alt Games, an arcade and publishing platform for indie browser games.",
+      "subOrganization": {
+        "@type": "Organization",
+        "name": "Alt Games",
+        "url": "https://alternative.games/",
+        "logo": "https://eligeant.com/assets/alt-games.png"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "name": "Eligeant",
+      "url": "https://eligeant.com/",
+      "publisher": { "@id": "https://eligeant.com/#organization" }
+    }
+  ]
+}
+</script>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    min-height: 100vh; min-height: 100svh;
+    display: flex; flex-direction: column; align-items: center;
+    padding: 24px;
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    color: #fff; text-align: center; line-height: 1.6;
+    background: #3a0660 linear-gradient(150deg, #e7c06a 0%, #8a4a6e 32%, #4a0a70 68%, #2a0450 100%);
+  }
+  main { margin: auto; max-width: 34rem; display: flex; flex-direction: column; align-items: center; gap: 28px; padding: 40px 0; }
+  .mark { width: 128px; height: 128px; border-radius: 28px; box-shadow: 0 18px 50px rgba(20, 0, 35, .45); }
+  h1 { font-size: clamp(3rem, 12vw, 4.75rem); font-weight: 400; letter-spacing: .02em; line-height: 1.1; text-shadow: 0 2px 18px rgba(20, 0, 35, .35); }
+  .lede { font-size: 1.25rem; text-wrap: balance; }
+  a { color: inherit; }
+  .company {
+    display: flex; align-items: center; gap: 16px; width: 100%; max-width: 22rem;
+    padding: 16px; text-align: left; text-decoration: none; border-radius: 18px;
+    background: rgba(255, 255, 255, .1); border: 1px solid rgba(255, 255, 255, .25);
+    transition: background .15s, transform .15s;
+  }
+  .company:hover, .company:focus-visible { background: rgba(255, 255, 255, .18); transform: translateY(-2px); }
+  .company img { width: 64px; height: 64px; border-radius: 14px; flex: none; }
+  .company strong { display: block; font-size: 1.25rem; font-weight: 600; }
+  .company span { display: block; font-size: .95rem; opacity: .85; line-height: 1.4; }
+  footer { font-size: .85rem; opacity: .7; }
+  @media (prefers-reduced-motion: reduce) { .company { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <img class="mark" src="assets/eligeant.png" alt="Eligeant logo" width="128" height="128">
+  <h1>Eligeant</h1>
+  <p class="lede">Eligeant is the parent company of <a href="https://alternative.games/">Alt Games</a>.</p>
+  <a class="company" href="https://alternative.games/">
+    <img src="assets/alt-games.svg" alt="Alt Games logo" width="64" height="64">
+    <span><strong>Alt Games</strong><span>An arcade and publishing platform for indie browser games.</span></span>
+  </a>
+</main>
+<footer>&copy; 2026 Eligeant</footer>
+</body>
+</html>
